@@ -1,0 +1,16 @@
+Ivanov N.M. 1998, enginner, group 1 
+Petrov P.I. 1999, enginner, group 2
+Pletnev I.S. 2001, laborant, group 4
+Gavrilov T.G. 1976, technik, group 1
+Boyko A.L. 1969, predsedatel, group 1
+Medvedev D.S. 2000, laborant, group 3
+Anisin N.M. 1966, predsedatel, group 2
+Petrov P.P. 1971, predsedatel, group 3
+Andrianov M.S. 1999, laborant, group 1
+Berdyev A.G. 1955, predsedatel, group 4
+Nefedov A.L. 1992, technik, group 4
+Chugunin I.U. 2001, laborant, group 2
+Semenov E.S. 1994, technik, group 2
+Panin R.G. 1995, technik, group 3
+Parfenov A.L. 1998, enginner, group 4
+Buch G.G. 1996, enginner, group 3
